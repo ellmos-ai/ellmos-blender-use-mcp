@@ -529,7 +529,7 @@ Der Server setzt 10 Architektur- und Laufzeit-Invarianten durch:
 - **RunAsInvoker-Prinzip**: Funktioniert im unprivilegierten Standard-Benutzerkonto; verlangt keinerlei Administrator-Rechte.
 - **Prozessbereinigung**: Windows-Prozessbäume werden bei Zeitüberschreitung sauber über `taskkill /pid <PID> /T /F` beendet.
 - **Offline-Garantie**: Keine Verbindung zu Asset-Stores, externen Schnittstellen oder Telemetrie-Diensten.
-- **Schwachstellenmeldung**: In [SECURITY.md](SECURITY.md) finden Sie Kontaktmöglichkeiten und unsere verbindliche 48-Stunden-Reaktionsfrist.
+- **Schwachstellenmeldung**: In [SECURITY.md](SECURITY.md) finden Sie den Meldeweg und unser 48-Stunden-Reaktionsziel (Richtwert).
 
 ---
 

@@ -22,7 +22,7 @@ All contributions must strictly adhere to our core architectural invariants:
 7. **Fail-Closed Ephemeral Staging & Script Cleanup (`INV-CLEAN-07`)**: Ephemeral Python scripts and temporary render output files are unconditionally purged upon execution completion.
 8. **Cross-Platform OS Parity (`INV-CROSS-08`)**: Full compatibility across Windows, POSIX Linux, and macOS across Node.js 18-24.
 9. **Cloud-Sync Conflict & Multi-Agent Lock Defense (`INV-SYNC-09`)**: Hardened `.gitignore` preventing cloud-sync collision tokens (`*-WORKSTATION*`, `*-IDEAPAD*`, `*conflicted copy*`) and multi-agent lockfiles (`LOCK*`, `LOCK.user.*`, `LOCK.until.*`, `LOCK.condition.*`).
-10. **Bilingual Security SLA (`INV-SLA-10`)**: Binding 48-hour initial response SLA, 5-business-day triage assessment, and 30-day remediation commitment for all reported vulnerabilities via `security@ellmos.ai` and `security@open-bricks.org`.
+10. **Bilingual Security SLA (`INV-SLA-10`)**: Best-effort targets of 48 hours for the initial response, 5 business days for triage, and 30 days for remediation of reported vulnerabilities; the reporting channel is defined in [SECURITY.md](SECURITY.md).
 
 ### 2. Plan D Local Development Workflow
 
@@ -62,8 +62,8 @@ This software is provided free of charge as open-source software under the MIT L
 ### 6. Security Contact & Vulnerability Reporting
 
 Please report security issues privately:
-- Maintainer & Security Team: [security@ellmos.ai](mailto:security@ellmos.ai), [security@open-bricks.org](mailto:security@open-bricks.org), [lukas@ellmos.ai](mailto:lukas@ellmos.ai), [support@lukasgeiger.com](mailto:support@lukasgeiger.com)
-- Adhere to the 48h Security Response SLA (`INV-SLA-10`) as detailed in [SECURITY.md](SECURITY.md).
+- Use the channel described in [SECURITY.md](SECURITY.md): GitHub Private Vulnerability Reporting when enabled, otherwise a detail-free `Security contact request` issue.
+- Never post vulnerability details publicly. Response targets (`INV-SLA-10`) are best-effort.
 
 ---
 
@@ -85,7 +85,7 @@ Alle Beiträge müssen unsere verbindlichen Kern-Invarianten strikt einhalten:
 7. **Ausfallsichere ephemere Bereinigung (`INV-CLEAN-07`)**: Temporäre Python-Skripte und temporäre Render-Ausgabedateien werden nach Abschluss der Ausführung bedingungslos bereinigt.
 8. **Plattformübergreifende Betriebssystem-Parität (`INV-CROSS-08`)**: Vollständige Kompatibilität unter Windows, POSIX-Linux und macOS über Node.js 18-24 hinweg.
 9. **Cloud-Sync Konflikt- & Lock-Schutz (`INV-SYNC-09`)**: Gehärtete `.gitignore` gegen Cloud-Sync-Konfliktdateien (`*-WORKSTATION*`, `*-IDEAPAD*`, `*conflicted copy*`) und Multi-Agenten-Locks (`LOCK*`, `LOCK.user.*`, `LOCK.until.*`, `LOCK.condition.*`).
-10. **Zweisprachige Sicherheits-SLA (`INV-SLA-10`)**: Verbindliche 48-Stunden-Erstantwortgarantie, 5-Werktage-Triage-Zusage und 30-Tage-Behebungszusage für Sicherheitsmeldungen über `security@ellmos.ai` und `security@open-bricks.org`.
+10. **Zweisprachige Sicherheits-SLA (`INV-SLA-10`)**: Richtwerte von 48 Stunden für die Erstantwort, 5 Werktagen für die Triage und 30 Tagen für die Behebung gemeldeter Sicherheitslücken; der Meldeweg steht in [SECURITY.md](SECURITY.md).
 
 ### 2. Plan D Lokaler Entwicklungsworkflow
 
@@ -125,5 +125,5 @@ Diese Software wird unentgeltlich als Open-Source-Software unter der MIT-Lizenz 
 ### 6. Sicherheitskontakt & Meldung von Sicherheitslücken
 
 Sicherheitsbefunde bitte vertraulich melden:
-- Maintainer & Security-Team: [security@ellmos.ai](mailto:security@ellmos.ai), [security@open-bricks.org](mailto:security@open-bricks.org), [lukas@ellmos.ai](mailto:lukas@ellmos.ai), [support@lukasgeiger.com](mailto:support@lukasgeiger.com)
-- Einhaltung der 48h Security Response SLA (`INV-SLA-10`) gemäß [SECURITY.md](SECURITY.md).
+- Nutze den in [SECURITY.md](SECURITY.md) beschriebenen Weg: GitHub Private Vulnerability Reporting, sofern aktiviert, sonst ein Issue `Security contact request` ohne Details.
+- Details zu Sicherheitslücken nie öffentlich posten. Die Reaktionsziele (`INV-SLA-10`) sind Richtwerte.

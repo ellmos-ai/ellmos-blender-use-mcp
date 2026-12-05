@@ -46,11 +46,11 @@
 
 If you discover a potential security issue in `ellmos-blender-use-mcp`:
 
-1. Please do **not** open a public issue on GitHub.
-2. Report the vulnerability privately by contacting the maintainers directly at [security@open-bricks.org](mailto:security@open-bricks.org), [security@ellmos.ai](mailto:security@ellmos.ai), [lukas@ellmos.ai](mailto:lukas@ellmos.ai), or [support@lukasgeiger.com](mailto:support@lukasgeiger.com) (GitHub Security Advisories / Private Vulnerability Reporting is disabled on this repository unless explicitly enabled).
-3. Provide a clear description of the vulnerability, steps to reproduce, and potential impact.
-4. We acknowledge receipt within 48 hours, provide a preliminary assessment within 5 business days, and coordinate a disclosure timeline.
-5. Confirmed security vulnerabilities are remediated within 30 calendar days (INV-SLA-10).
+1. Never put vulnerability details, proof-of-concept code, or affected paths into a public issue, pull request, or discussion.
+2. Preferred channel: GitHub Security Advisories / Private Vulnerability Reporting at [https://github.com/ellmos-ai/ellmos-blender-use-mcp/security/advisories/new](https://github.com/ellmos-ai/ellmos-blender-use-mcp/security/advisories/new). This form only works while private reporting is enabled for the repository.
+3. If that form is unavailable, open a public issue titled `Security contact request` at [https://github.com/ellmos-ai/ellmos-blender-use-mcp/issues/new](https://github.com/ellmos-ai/ellmos-blender-use-mcp/issues/new) **without any details**. A maintainer then arranges a private channel with you.
+4. In the private channel, provide a clear description of the vulnerability, steps to reproduce, and potential impact.
+5. Response targets (`INV-SLA-10`) are best-effort goals of a volunteer-maintained project, not a contractual guarantee: acknowledgment within 48 hours, a preliminary assessment within 5 business days, and remediation of confirmed vulnerabilities within 30 calendar days.
 
 ---
 
@@ -89,8 +89,9 @@ If you discover a potential security issue in `ellmos-blender-use-mcp`:
 
 Sollten Sie eine Sicherheitslücke entdecken:
 
-1. Eröffnen Sie bitte **kein** öffentliches GitHub-Issue.
-2. Melden Sie den Befund vertraulich direkt per E-Mail an [security@open-bricks.org](mailto:security@open-bricks.org), [security@ellmos.ai](mailto:security@ellmos.ai), [lukas@ellmos.ai](mailto:lukas@ellmos.ai) oder [support@lukasgeiger.com](mailto:support@lukasgeiger.com) (GitHub Security Advisories / Private Vulnerability Reporting ist in diesem Repository standardmäßig deaktiviert).
-3. Wir bestätigen den Eingang innerhalb von 48 Stunden, liefern innerhalb von 5 Werktagen eine Ersteinschätzung und koordinieren die Behebung.
-4. Bestätigte Sicherheitslücken werden innerhalb von 30 Kalendertagen behoben (INV-SLA-10).
+1. Schreiben Sie niemals Details, Proof-of-Concept-Code oder betroffene Pfade in ein öffentliches Issue, einen Pull Request oder eine Diskussion.
+2. Bevorzugter Weg: GitHub Security Advisories / Private Vulnerability Reporting unter [https://github.com/ellmos-ai/ellmos-blender-use-mcp/security/advisories/new](https://github.com/ellmos-ai/ellmos-blender-use-mcp/security/advisories/new). Das Formular funktioniert nur, solange private Meldungen für das Repository aktiviert sind.
+3. Ist das Formular nicht verfügbar, eröffnen Sie unter [https://github.com/ellmos-ai/ellmos-blender-use-mcp/issues/new](https://github.com/ellmos-ai/ellmos-blender-use-mcp/issues/new) ein öffentliches Issue mit dem Titel `Security contact request` **ohne jegliche Details**. Ein Maintainer vereinbart dann einen privaten Kanal mit Ihnen.
+4. Beschreiben Sie im privaten Kanal die Sicherheitslücke, die Schritte zur Reproduktion und die möglichen Auswirkungen.
+5. Die Reaktionsziele (`INV-SLA-10`) sind Richtwerte eines ehrenamtlich gepflegten Projekts und keine vertragliche Zusage: Eingangsbestätigung innerhalb von 48 Stunden, Ersteinschätzung innerhalb von 5 Werktagen, Behebung bestätigter Sicherheitslücken innerhalb von 30 Kalendertagen.
 
