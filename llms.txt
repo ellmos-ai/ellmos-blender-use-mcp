@@ -107,7 +107,7 @@ headless 3d asset validation
 - `INV-CLEAN-07`: Fail-Closed Ephemeral Staging & Script Cleanup (purges temp Python files).
 - `INV-CROSS-08`: Cross-Platform Operating System Parity (Windows, Linux, macOS).
 - `INV-SYNC-09`: Cloud-Sync & Multi-Host Lock Discipline (hardened against sync collisions).
-- `INV-SLA-10`: 48h Security Response & 5-Day Triage SLA (binding response commitment).
+- `INV-SLA-10`: 48h Security Response & 5-Day Triage SLA (best-effort response target).
 
 ## Statutory Notice (§ 521 BGB)
 

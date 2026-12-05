@@ -126,10 +126,13 @@ for (const [manifestName, description] of [
 // 6. Security and Documentation existence & parity
 const securityMd = readFileSync(path.join(root, "SECURITY.md"), "utf8");
 assert.ok(existsSync(path.join(root, "SECURITY.md")), "SECURITY.md must exist");
-assert.ok(securityMd.includes("security@open-bricks.org"), "SECURITY.md missing security@open-bricks.org contact");
-assert.ok(securityMd.includes("security@ellmos.ai"), "SECURITY.md missing security@ellmos.ai contact");
-assert.ok(securityMd.includes("lukas@ellmos.ai"), "SECURITY.md missing lukas@ellmos.ai contact");
-assert.ok(securityMd.includes("support@lukasgeiger.com"), "SECURITY.md missing support@lukasgeiger.com contact");
+// No mailbox may be promised as a reporting channel: none of the former addresses is deliverable.
+assert.ok(!/mailto:|[\w.+-]+@[\w-]+\.[a-z]{2,}/i.test(securityMd), "SECURITY.md must not promise an email reporting channel");
+assert.ok(securityMd.includes("/security/advisories/new"), "SECURITY.md missing private advisory form link");
+assert.strictEqual(securityMd.split("Security contact request").length - 1, 2, "SECURITY.md needs the detail-free fallback in both languages");
+assert.ok(/best-effort/.test(securityMd) && /Richtwerte/.test(securityMd), "SECURITY.md must word response targets as best-effort");
+assert.ok(!/security@|lukas@/.test(contributing), "CONTRIBUTING.md must not list security mailboxes");
+assert.ok(!/\bbinding\b/i.test(contributing) && !/Verbindliche/.test(contributing), "CONTRIBUTING.md must not call the security targets binding");
 assert.ok(securityMd.includes("GitHub Security Advisories"), "SECURITY.md missing GitHub Security Advisories reference");
 assert.ok(securityMd.includes("## English"), "SECURITY.md missing English section");
 assert.ok(securityMd.includes("## Deutsch"), "SECURITY.md missing Deutsch section");

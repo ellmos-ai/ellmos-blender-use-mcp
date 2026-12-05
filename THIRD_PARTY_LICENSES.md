@@ -60,7 +60,7 @@ The package enforces 10 governance and architectural invariants verified during 
 | `INV-CLEAN-07` | **Fail-Closed Cleanup** | Ephemeral Python verification scripts and temporary staging files are unconditionally purged upon completion. |
 | `INV-CROSS-08` | **Cross-Platform OS Parity** | Windows, Linux, and macOS execution verified via `test/blender-resolution.test.js` and multi-OS CI. |
 | `INV-SYNC-09` | **Cloud-Sync & Lock Discipline** | Strict `.gitignore` defense patterns preventing cloud-sync collisions (`*-WORKSTATION*`, `*conflicted copy*`, `LOCK.*`). |
-| `INV-SLA-10` | **48h Security SLA** | Binding 48-hour security inquiry acknowledgment and 5-day triage commitment in `SECURITY.md`. |
+| `INV-SLA-10` | **48h Security SLA** | Best-effort 48-hour security inquiry acknowledgment and 5-day triage target in `SECURITY.md`. |
 
 ## 5. Unprivileged RunAsInvoker Non-Elevation Certification
 

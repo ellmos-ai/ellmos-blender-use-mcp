@@ -529,7 +529,7 @@ The server enforces 10 architectural and runtime invariants to guarantee privacy
 - **RunAsInvoker Non-Elevation**: Runs strictly under standard unprivileged user accounts; no administrator or root privileges required.
 - **Process Cleanup**: Subprocesses are supervised; Windows processes are cleanly killed via `taskkill /pid <PID> /T /F` on timeout.
 - **Offline Assurance**: No remote asset marketplaces, external APIs, or usage telemetry are involved.
-- **Vulnerability Disclosure**: Review [SECURITY.md](SECURITY.md) for official coordination contacts and our binding 48-hour response SLA.
+- **Vulnerability Disclosure**: Review [SECURITY.md](SECURITY.md) for the reporting channel and our best-effort 48-hour response target.
 
 ---
 
@@ -690,4 +690,4 @@ Distributed under the MIT License. See [LICENSE](LICENSE) and [NOTICE](NOTICE) f
 This open-source package is provided free of charge without consideration (Gefälligkeit). Under statutory German law (§ 521 BGB), liability for defects in quality and title is strictly limited to intentional misconduct (Vorsatz) and gross negligence (grobe Fahrlässigkeit).
 
 ### Security Response Commitment
-Security vulnerabilities are triaged within 48 hours under our binding Security SLA. Refer to [SECURITY.md](SECURITY.md) for coordinated disclosure guidelines.
+Security vulnerabilities are triaged on a best-effort basis, with a 48-hour response target. Refer to [SECURITY.md](SECURITY.md) for coordinated disclosure guidelines.

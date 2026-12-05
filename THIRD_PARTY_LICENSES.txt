@@ -68,7 +68,7 @@ All 10 architectural and runtime governance invariants are confirmed:
 - INV-CLEAN-07: Fail-Closed Cleanup (guaranteed purge of ephemeral scripts and temporary render output)
 - INV-CROSS-08: Cross-Platform OS Parity (verified on Windows, Linux, and macOS across Node.js 18-24)
 - INV-SYNC-09: Cloud-Sync & Lock Discipline (multi-host conflict copy & canonical lock prevention in .gitignore)
-- INV-SLA-10: 48h Response, 5-Day Triage & 30-Day Remediation SLA (binding security commitments in SECURITY.md)
+- INV-SLA-10: 48h Response, 5-Day Triage & 30-Day Remediation SLA (best-effort security targets in SECURITY.md)
 
 ## Statutory Disclaimer & Security SLA
 
