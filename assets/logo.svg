@@ -129,7 +129,7 @@
 
   <!-- Titelbogen oben -->
   <text font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="56" fill="#eef2f6" letter-spacing="4" stroke="#0d2f4d" stroke-width="1">
-    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">ELLMOS BLENDER USE MCP</textPath>
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">BLENDER USE MCP SERVER</textPath>
   </text>
 
   <!-- Claim-Bogen unten -->
