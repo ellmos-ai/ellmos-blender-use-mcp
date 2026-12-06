@@ -2,7 +2,7 @@
 
 > Local-first, add-on-free MCP asset-QA tool for headless Blender FBX reimport verification and bounded background script runs.
 
-Canonical repository: https://github.com/ellmos-ai/ellmos-blender-use-mcp
+Canonical repository: https://github.com/open201miles/blender-use-mcp
 npm package: https://www.npmjs.com/package/ellmos-blender-use-mcp
 MCP registry name: io.github.ellmos-ai/ellmos-blender-use-mcp
 License: MIT (Canonical attribution: NOTICE)
@@ -34,7 +34,7 @@ npx -y ellmos-blender-use-mcp
 or install from source:
 
 ```bash
-git clone https://github.com/ellmos-ai/ellmos-blender-use-mcp.git
+git clone https://github.com/open201miles/blender-use-mcp.git
 cd ellmos-blender-use-mcp
 npm install
 npm run build

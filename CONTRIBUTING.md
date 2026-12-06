@@ -7,7 +7,7 @@
 <a id="english"></a>
 ## English
 
-Thank you for your interest in contributing to **ellmos-blender-use-mcp** (`ellmos-ai/ellmos-blender-use-mcp`), the authoritative Model Context Protocol (MCP) server for local-first, add-on-free, headless Blender FBX reimport QA, four-view visual geometry verification, and bounded background script execution.
+Thank you for your interest in contributing to **ellmos-blender-use-mcp** (`open201miles/blender-use-mcp`), the authoritative Model Context Protocol (MCP) server for local-first, add-on-free, headless Blender FBX reimport QA, four-view visual geometry verification, and bounded background script execution.
 
 ### 1. Architectural Principles & 10 Governance Invariants
 
@@ -30,7 +30,7 @@ In accordance with our architecture (Plan D), the local git repository serves as
 
 ```bash
 # Clone the canonical repository
-git clone https://github.com/ellmos-ai/ellmos-blender-use-mcp.git
+git clone https://github.com/open201miles/blender-use-mcp.git
 cd ellmos-blender-use-mcp
 
 # Install dependencies
@@ -70,7 +70,7 @@ Please report security issues privately:
 <a id="deutsch"></a>
 ## Deutsch
 
-Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-blender-use-mcp** (`ellmos-ai/ellmos-blender-use-mcp`), dem maßgeblichen Model Context Protocol (MCP) Server für lokale, Add-on-freie Headless-Blender FBX-Reimport-Prüfung, 4-Sichten visuelle Geometrieverifikation und ressourcenbegrenzte Python-Hintergrundausführung.
+Vielen Dank für dein Interesse an einer Mitwirkung bei **ellmos-blender-use-mcp** (`open201miles/blender-use-mcp`), dem maßgeblichen Model Context Protocol (MCP) Server für lokale, Add-on-freie Headless-Blender FBX-Reimport-Prüfung, 4-Sichten visuelle Geometrieverifikation und ressourcenbegrenzte Python-Hintergrundausführung.
 
 ### 1. Architektur-Prinzipien & 10 Governance-Invarianten
 
@@ -93,7 +93,7 @@ Gemäß unserer Architektur (Plan D) bildet das lokale Git-Repository die allein
 
 ```bash
 # Kanonischen Klon verwenden
-git clone https://github.com/ellmos-ai/ellmos-blender-use-mcp.git
+git clone https://github.com/open201miles/blender-use-mcp.git
 cd ellmos-blender-use-mcp
 
 # Abhängigkeiten installieren
