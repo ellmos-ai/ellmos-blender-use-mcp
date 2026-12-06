@@ -4,11 +4,11 @@
   "version": "0.1.0-alpha.10",
   "title": "ellmos Blender Use",
   "description": "Blender QA: executable discovery, background scripts, structural FBX reimport, four-view visual",
-  "websiteUrl": "https://github.com/ellmos-ai/ellmos-blender-use-mcp",
+  "websiteUrl": "https://github.com/open201miles/blender-use-mcp",
   "repository": {
-    "url": "https://github.com/ellmos-ai/ellmos-blender-use-mcp",
+    "url": "https://github.com/open201miles/blender-use-mcp",
     "source": "github",
-    "id": "ellmos-ai/ellmos-blender-use-mcp"
+    "id": "open201miles/blender-use-mcp"
   },
   "packages": [
     {

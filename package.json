@@ -60,12 +60,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ellmos-ai/ellmos-blender-use-mcp.git"
+    "url": "git+https://github.com/open201miles/blender-use-mcp.git"
   },
   "bugs": {
-    "url": "https://github.com/ellmos-ai/ellmos-blender-use-mcp/issues"
+    "url": "https://github.com/open201miles/blender-use-mcp/issues"
   },
-  "homepage": "https://github.com/ellmos-ai/ellmos-blender-use-mcp#readme",
+  "homepage": "https://github.com/open201miles/blender-use-mcp#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
     "update-notifier": "^7.3.1",
